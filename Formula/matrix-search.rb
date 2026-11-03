@@ -9,8 +9,8 @@ class MatrixSearch < Formula
   # the binary is hosted on this public tap for token-free installs.
   on_linux do
     on_intel do
-      url "https://github.com/yncyrydybyl/homebrew-tap/releases/download/v0.5.0/matrix-search-v0.5.0-x86_64-linux.tar.gz"
-      sha256 "5deb805a55a79174b4b5b73b7644c3dd648e50e8918906bd796ada82402c03b8"
+      url "https://github.com/yncyrydybyl/homebrew-tap/releases/download/v0.5.1/matrix-search-v0.5.1-x86_64-linux.tar.gz"
+      sha256 "803f6c97e0d6f318418fee2ef8478afef8b512162c8c52df4e50125f06ee5ae2"
     end
   end
 
